@@ -1,0 +1,127 @@
+#revoraMobileLoading{
+ position:fixed;inset:0;z-index:10300;display:grid;place-items:center;
+ padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+ background:#080a0d;color:#f8fafc;font-family:Barlow,system-ui,sans-serif;
+}
+#revoraMobileLoading[hidden]{display:none}
+.ml-card{width:min(92vw,460px);text-align:center;padding:clamp(16px,4vw,34px);box-sizing:border-box;border-top:2px solid #ef414a}
+.ml-brand{margin:0;font:800 clamp(32px,7vw,55px)/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.09em}
+.ml-brand span{color:#ff525b}
+.ml-card h2{margin:16px 0 4px;font:700 clamp(21px,4vw,30px)/1.15 Barlow,system-ui,sans-serif}
+.ml-status{min-height:2.5em;margin:12px 0;color:#c1c9d2;font-size:14px;overflow-wrap:anywhere}
+.ml-card progress{width:100%;height:5px;accent-color:#f2444e;display:block}
+.ml-actions{display:none;justify-content:center;gap:10px}
+.ml-error progress{display:none}.ml-error .ml-actions{display:flex}
+.ml-actions button{min-height:44px;padding:0 16px;border:1px solid #525a65;border-radius:8px;background:#231b22;color:#fff;font:700 14px Barlow,system-ui,sans-serif}
+.ml-actions button:first-child{background:#b81e32}
+html.hcr-mobile #m23Menu,html.hcr-mobile dialog{font-family:Barlow,system-ui,sans-serif}
+html.hcr-mobile #m23Menu{background:linear-gradient(90deg,#0b0e13ef,#10131930)!important;}
+html.hcr-mobile #m23Menu .m23Main{min-height:0;overflow:auto;overscroll-behavior:contain;}
+html.hcr-mobile #m23Menu button,html.hcr-mobile dialog button,html.hcr-mobile #m23Pause button{min-height:44px;touch-action:manipulation}
+html.hcr-mobile #m23Menu h1,html.hcr-mobile #m23Menu h2,html.hcr-mobile dialog h2{font-style:normal;letter-spacing:.02em;line-height:1}
+html.hcr-mobile #m23Menu .m23HeadActions{flex-wrap:wrap;justify-content:flex-end;row-gap:4px;min-width:0}
+html.hcr-mobile #m23Menu .m23Head{height:auto;min-height:46px;flex:none;gap:8px}
+html.hcr-mobile #m23Menu .m23Foot{display:none}
+html.hcr-mobile dialog::backdrop{backdrop-filter:none!important;background:#080a0edb}
+html.hcr-mobile dialog:not(#settingsDialog):not(#rideSettings24){box-sizing:border-box;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}
+html.hcr-mobile #rideSettings24 .m24Sliders{max-height:48dvh;overflow:auto}
+html.hcr-mobile #m23Drive .m23Telemetry{font-variant-numeric:tabular-nums}
+@media(max-width:620px){
+ html.hcr-mobile #m23Menu{background:linear-gradient(180deg,#11151daa,#0b0e13f8 55%)!important}
+ html.hcr-mobile #m23Menu .m23HeadActions button{padding:0 8px;font-size:11px}
+ html.hcr-mobile .s80grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html.hcr-mobile #m23Menu .m23Head .cur72{height:28px!important}
+}
+@media(max-height:420px) and (orientation:landscape){
+ html.hcr-mobile #m23Menu .m23HeadActions{gap:4px}
+ html.hcr-mobile #m23Menu .m23Main{padding-bottom:4px}
+ .ml-card{padding-block:9px}.ml-card h2{margin-top:8px}
+}
+
+html.hcr-mobile #m23Menu .m23Brand{font:800 clamp(17px,3vw,26px)/1 Barlow,system-ui,sans-serif;letter-spacing:.11em;white-space:nowrap}
+html.hcr-mobile #m23Menu .m23Brand strong{color:#ff5059}
+html.hcr-mobile #m23Menu .m23Home{height:auto;min-height:100%;grid-template-columns:minmax(235px, .91fr) minmax(225px,1fr);gap:clamp(14px,3vw,30px)}
+html.hcr-mobile #m23Menu .m23HomeContent{gap:10px;max-width:initial}
+html.hcr-mobile #m23Menu .m23Slogan{font:800 clamp(30px,5vw,52px)/1 "Barlow Condensed",Barlow,sans-serif;margin:0}
+html.hcr-mobile #m23Menu .m23ModeRow button{min-height:58px;justify-content:flex-start;text-align:left;padding:10px 12px!important}
+html.hcr-mobile #m23Menu .m23ModeRow button span{font:800 clamp(14px,2.5vw,21px)/1 Barlow,sans-serif!important;font-style:normal!important;letter-spacing:0!important}
+html.hcr-mobile #m23Menu .m23ModeRow button.m23PrimaryRide{background:#aa1e2b!important;border-color:#f25b66}
+html.hcr-mobile #m23Menu .m23ModeRow button::after{display:none}
+html.hcr-mobile #m23Menu .m23HomeLinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+html.hcr-mobile #m23Menu .m23HomeLinks button{padding:6px!important;min-width:0;font:700 clamp(11px,1.8vw,14px)/1.05 Barlow,sans-serif}
+html.hcr-mobile #m23Menu .m23HomePreview{position:relative;min-height:176px;background:transparent}
+html.hcr-mobile #m23Menu .m23Selected{position:absolute;bottom:3px;left:0;display:grid;gap:3px;padding:8px 12px;border-left:2px solid #f44a57;background:#0d1016d9;pointer-events:none}
+html.hcr-mobile #m23Menu .m23Selected small{color:#b7bdc6;font-size:11px}
+html.hcr-mobile #m23Menu .m23Selected b{font:800 clamp(19px,2.8vw,26px)/1 "Barlow Condensed",Barlow,sans-serif}
+@media(orientation:portrait){
+ html.hcr-mobile #m23Menu .m23Home{display:flex;justify-content:stretch}
+ html.hcr-mobile #m23Menu .m23HomePreview{min-height:155px;width:100%}
+ html.hcr-mobile #m23Menu .m23HomeContent{width:100%}
+}
+@media(max-height:380px) and (orientation:landscape){
+ html.hcr-mobile #m23Menu .m23Home{gap:12px}
+ html.hcr-mobile #m23Menu .m23ModeRow button{min-height:46px}
+ html.hcr-mobile #m23Menu .m23HomeLinks button{min-height:43px}
+}
+
+html.hcr-mobile #m23Menu .m23Brand{display:flex;align-items:center;gap:8px}
+html.hcr-mobile #m23Menu .m23Brand img{display:block;width:clamp(32px,7vh,48px);height:auto}
+html.hcr-mobile #intro26 .rvBetaLogo,.ml-card .rvBetaLogo{display:block;width:min(23vh,108px);height:auto;margin:0 auto 8px}
+html.hcr-mobile #m23Drive#m23Drive #touch#touch .rvTouchBounds{
+ display:block!important;position:absolute;pointer-events:none;
+ inset:max(101px,calc(env(safe-area-inset-top) + 86px)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))
+}
+html.hcr-mobile #m23Drive#m23Drive #touch#touch button.rvTouch,#rvTouchEditor button.rvTouch{
+ position:absolute!important;left:var(--rv-x,-100px)!important;top:var(--rv-y,-100px)!important;
+ right:auto!important;bottom:auto!important;transform:translate(-50%,-50%)!important;
+ width:var(--rv-size,48px)!important;height:var(--rv-size,48px)!important;
+ min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;
+ padding:0!important;margin:0!important;border:0!important;border-radius:50%!important;
+ background:transparent!important;box-shadow:none!important;touch-action:none;pointer-events:auto
+}
+html.hcr-mobile #m23Drive#m23Drive #touch#touch button.rvTouch[hidden]{display:none!important}
+html.hcr-mobile #m23Drive#m23Drive #touch#touch button.rvTouch::after,
+html.hcr-mobile #m23Drive#m23Drive #touch#touch button.rvTouch::before{content:none!important}
+.rvTouchArt{position:absolute;inset:4px;display:grid;place-items:center;opacity:var(--rv-opacity,.86);pointer-events:none;color:#eef0f2}
+.rvTouchArt img{width:100%;height:100%;object-fit:contain;user-select:none}
+.rvTouchArt:has(svg),.rvTouchArt:has(>span){border-radius:50%;border:1px solid #ffffff56;background:#181b20b5}
+.rvTouchArt svg{width:56%!important;height:56%!important}
+.rvTouch.rvHeld .rvTouchArt{transform:scale(.91);filter:brightness(1.25)}
+.rvEditTouch{width:100%;margin-top:10px!important;min-height:44px;padding:8px 12px;border:1px solid #53616d;background:#29343e;color:#f4f5f6}
+html.hcr-mobile #rvTouchEditor{
+ position:fixed;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+ margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:#11161de3!important;
+ color:#f4f6f8;overflow:hidden;font:600 13px Barlow,system-ui,sans-serif
+}
+#rvTouchEditor::backdrop{background:#05070a45}
+#rvTouchEditor header,#rvTouchEditor footer{
+ position:absolute;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));
+ display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;background:#202731f5;border-radius:10px
+}
+#rvTouchEditor header{top:max(6px,env(safe-area-inset-top));justify-content:space-between}
+#rvTouchEditor header small{color:#c1cbd3}
+#rvTouchEditor footer{bottom:max(6px,env(safe-area-inset-bottom));justify-content:space-between}
+#rvTouchEditor .rvTouchArena{
+ position:absolute;inset:max(57px,calc(env(safe-area-inset-top) + 47px)) max(12px,env(safe-area-inset-right))
+ max(108px,calc(env(safe-area-inset-bottom) + 100px)) max(12px,env(safe-area-inset-left));
+ border:1px dashed #9eacba65;border-radius:12px
+}
+#rvTouchEditor .rvTouch{outline:1px dashed #a9b7c7a0}
+#rvTouchEditor .rvTouch[aria-pressed=true]{outline:2px solid #f04b57}
+.rvTouchSliders,.rvEditorActions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.rvTouchSliders label{display:flex;gap:6px;align-items:center}
+.rvTouchSliders input{width:clamp(62px,10vw,116px);accent-color:#f45561}
+.rvTouchSliders select,.rvEditorActions button{min-height:40px;padding:5px 9px;color:#f0f3f5;background:#36414d;border:1px solid #617181}
+.rvEditorActions button[data-action=save]{background:#ad2532}
+.rvEditorActions [role=status]{color:#ffca80;font-size:11px}
+@media(max-width:450px){
+ #rvTouchEditor .rvTouchArena{bottom:max(160px,calc(env(safe-area-inset-bottom) + 152px))}
+}
+#revoraAccount{width:min(480px,94vw);max-height:90dvh;box-sizing:border-box;text-align:center}
+#revoraAccount img{width:clamp(48px,20vh,116px);height:auto;border-radius:12px}
+#revoraAccount h2{margin:10px 0 6px}
+#revoraAccount p{margin:7px 0;color:#c6cdd6}
+#revoraAccount [role=status]{min-height:1em;color:#ffc8cb}
+#revoraAccount [data-actions]{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+#revoraAccount button{min-height:44px;padding:8px;color:#fff;background:#282e36;border:1px solid #53606c}
+#revoraAccount button:first-child{background:#a72835;border-color:#f05b64}
